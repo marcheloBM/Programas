@@ -3,7 +3,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Activación de Microsoft Office",
-  image: "img/Tutoriales/office-activation.png",
+  image: "img/Help/office-activation.png",
 
   description:
     "Guía informativa sobre los métodos de activación de Microsoft Office y los distintos tipos de licencia disponibles.",
@@ -105,7 +105,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Activación de Windows",
-  image: "img/Tutoriales/windows-activation.webp",
+  image: "img/Help/windows-activation.webp",
 
   description:
     "Guía informativa sobre la activación de Windows, los tipos de licencia disponibles y cómo comprobar el estado de activación del sistema.",
@@ -240,7 +240,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Atajos de Teclado para Windows",
-  image: "img/Tutoriales/windows-shortcuts.png",
+  image: "img/Help/windows-shortcuts.png",
 
   description:
     "Guía con los atajos de teclado, gestos táctiles y accesos rápidos más utilizados en Windows para mejorar la productividad y agilizar las tareas diarias.",
@@ -371,7 +371,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Cable de Red RJ45",
-  image: "img/Tutoriales/rj45-cable.jpg",
+  image: "img/Help/rj45-cable.jpg",
 
   description:
     "Guía sobre los estándares de cableado RJ45, diferencias entre T568A y T568B, y cómo identificar cables directos y cruzados.",
@@ -506,7 +506,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Comandos de Ubuntu",
-  image: "img/Tutoriales/comandos-ubuntu.jpg",
+  image: "img/Help/comandos-ubuntu.jpg",
 
   description:
     "Guía rápida con comandos básicos de Ubuntu para actualizar el sistema, instalar paquetes, utilizar la terminal y gestionar archivos.",
@@ -639,7 +639,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Comandos de Windows",
-  image: "img/Tutoriales/comandos-windows.webp",
+  image: "img/Help/comandos-windows.webp",
 
   description:
     "Guía de referencia con comandos de Windows para acceder rápidamente a herramientas del sistema, administración, red, almacenamiento y configuración.",
@@ -777,7 +777,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Instalación de Microsoft Office",
-  image: "img/Tutoriales/instalacion-office.jpg",
+  image: "img/Help/instalacion-office.jpg",
 
   description:
     "Guía paso a paso para instalar Microsoft Office en Windows, incluyendo la preparación del sistema y la selección de aplicaciones.",
@@ -916,7 +916,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Respaldo de Drivers de Windows",
-  image: "img/Tutoriales/backup-drivers-windows.jpg",
+  image: "img/Help/backup-drivers-windows.jpg",
 
   description:
     "Guía para crear una copia de seguridad de los controladores instalados en Windows mediante PowerShell, útil antes de formatear o reinstalar el sistema.",
@@ -1054,7 +1054,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Cifrar un Disco Duro con BitLocker",
-  image: "img/Tutoriales/bitlocker.jpg",
+  image: "img/Help/bitlocker.jpg",
 
   description:
     "Guía para proteger discos y unidades mediante BitLocker, incluyendo comprobación de compatibilidad, configuración sin TPM y cifrado de unidades.",
@@ -1190,7 +1190,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Microsoft Defender por CMD",
-  image: "img/Tutoriales/cmd-defender.jpg",
+  image: "img/Help/cmd-defender.jpg",
 
   description:
     "Guía para utilizar Microsoft Defender desde la línea de comandos, realizar análisis antivirus, gestionar cuarentenas y actualizar firmas de seguridad.",
@@ -1334,7 +1334,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Verificar Estado de la Batería",
-  image: "img/Tutoriales/estado-bateria.jpg",
+  image: "img/Help/estado-bateria.jpg",
 
   description:
     "Guía para generar informes de batería en Windows utilizando PowerShell y analizar el estado, autonomía y desgaste de la batería de un portátil.",
@@ -1468,7 +1468,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Historial de Errores de Windows",
-  image: "img/Tutoriales/historial-errores-windows.jpg",
+  image: "img/Help/historial-errores-windows.jpg",
 
   description:
     "Guía para consultar el historial de errores y el monitor de confiabilidad de Windows con el fin de detectar aplicaciones inestables, fallos del sistema y errores recurrentes.",
@@ -1599,7 +1599,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Hyper-V",
-  image: "img/Tutoriales/hyper-v.jpg",
+  image: "img/Help/hyper-v.jpg",
 
   description:
     "Sistema de virtualización de Microsoft incluido en Windows Pro, Enterprise y Education que permite crear y administrar máquinas virtuales.",
@@ -1770,7 +1770,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Acceso Directo a BIOS o UEFI",
-  image: "img/Tutoriales/ingresar-bios-uefi.jpg",
+  image: "img/Help/ingresar-bios-uefi.jpg",
 
   description:
     "Guía para crear un acceso directo que reinicie Windows y acceda directamente a la BIOS o UEFI sin necesidad de pulsar teclas durante el arranque.",
@@ -1905,7 +1905,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Obtener Clave de Windows",
-  image: "img/Tutoriales/obtener-clave-windows.jpg",
+  image: "img/Help/obtener-clave-windows.jpg",
 
   description:
     "Guía para consultar la clave de producto de Windows instalada en el equipo mediante CMD o el Editor del Registro.",
@@ -2039,7 +2039,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Reparar Windows",
-  image: "img/Tutoriales/reparar-windows.jpg",
+  image: "img/Help/reparar-windows.jpg",
 
   description:
     "Guía para diagnosticar y reparar errores de Windows utilizando CHKDSK, SFC y DISM, las principales herramientas integradas del sistema.",
@@ -2197,7 +2197,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "Actualizar Programas por CMD",
-  image: "img/Tutoriales/update-programas-cmd.jpg",
+  image: "img/Help/update-programas-cmd.jpg",
 
   description:
     "Guía para actualizar aplicaciones instaladas en Windows utilizando Windows Package Manager (winget) desde la línea de comandos.",
@@ -2332,7 +2332,7 @@ const pcHelp = [
 {
   console: "Tutoriales",
   name: "VirusTotal",
-  image: "img/Tutoriales/virustotal.jpg",
+  image: "img/Help/virustotal.jpg",
 
   description:
     "Servicio online gratuito que permite analizar archivos, direcciones URL, dominios e IPs utilizando múltiples motores antivirus y sistemas de detección.",
