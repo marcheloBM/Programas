@@ -11,6 +11,9 @@ const pcApps = [
 
   // Juegos
   ...pcGames,
+
+  // Información y Pruebas
+  ...pcInformacion,
   
   // Tutoriales
   ...pcHelp,
