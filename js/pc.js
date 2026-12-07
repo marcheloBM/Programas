@@ -1,5 +1,11 @@
 const pcApps = [
 
+  // Activación de Windows o Office
+  ...pcActivacion,
+
+  // Almacenamiento
+  ...pcAlmacenamiento,
+  
   // Backup
   ...pcBackup,
   

@@ -147,6 +147,21 @@ const pcHelp = [
 
     details: [
       {
+        title: "Metodo por CMD",
+        description: "Lo único que tienes que hacer es ejecutar la consola CMD.",
+        items: [
+          "Buscamos en Inicio CMD, y lo Ejecutamos como Administrador",
+          "Si no savemos que Sistema de windows tenemos instado ejecutamos el Siguiente comando:",
+          "<code>systeminfo</code> y Buscamos <b>Nombre del sistema operativo:</b> y continuamos",
+          "Ingresamos los sigientes comandos:",
+          "<code>slmgr /ipk XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code> (Reemplazamos las X por la clave de producto)",
+          "<code>slmgr /skms kms8.msguides.com</code> Si no funciona <code>slmgr /skms kms.digiboy.ir</code>",
+          "<code>slmgr /ato</code> y esperamos unos segundos",
+          "Ve a Configuración (Windows + i) - Actualizacion y seguridad - Activación.",
+          "Aquí verás la edición de Windows y el estado de activación.",
+        ],
+      },
+      {
         title: "Versiones compatibles",
         description: "Ediciones habituales.",
         items: [
