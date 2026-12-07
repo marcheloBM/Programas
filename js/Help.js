@@ -2463,4 +2463,118 @@ const pcHelp = [
     ],
   },
 },
+// Información de Memoria RAM
+{
+  console: "Tutoriales",
+  name: "Información de Memoria RAM",
+  image: "img/Help/informacion-ram.jpg",
+
+  description:
+    "Guía para obtener información detallada de la memoria RAM instalada utilizando comandos WMIC y herramientas integradas de Windows.",
+
+  website: null,
+
+  downloads: [],
+
+  guide: {
+    function:
+      "Consultar capacidad, velocidad, fabricante, tipo de memoria y cantidad máxima soportada por la placa base.",
+
+    compatibility: {
+      Windows10: "✅ Compatible",
+      Windows11: "✅ Compatible",
+      CMD: "✅ Compatible",
+      WMIC: "✅ Compatible",
+    },
+
+    requirements: [
+      "Windows",
+      "Símbolo del sistema (CMD)",
+      "Permisos de usuario",
+    ],
+
+    installation: [
+      "No requiere instalación.",
+      "Abrir CMD.",
+      "Ejecutar los comandos indicados.",
+    ],
+
+    usage:
+      "Permite identificar las características de los módulos de memoria instalados y conocer la capacidad máxima admitida por el sistema.",
+
+    notes:
+      "En equipos modernos algunos valores pueden mostrarse mediante SMBIOSMemoryType en lugar de MemoryType.",
+
+    author: "Microsoft",
+
+    details: [
+      {
+        title: "Información de Memoria",
+        description: "Comando principal.",
+        items: [
+          "wmic MemoryChip get BankLabel, Capacity, MemoryType, TypeDetail, Speed, Manufacturer",
+          "Muestra fabricante.",
+          "Muestra velocidad.",
+          "Muestra tipo de memoria.",
+        ],
+      },
+
+      {
+        title: "Tipos de Memoria",
+        description: "Valores de MemoryType.",
+        items: [
+          "20 = DDR",
+          "21 = DDR2",
+          "24 = DDR3",
+          "26 = DDR4",
+        ],
+      },
+
+      {
+        title: "Capacidad Máxima",
+        description: "Límite soportado por la placa base.",
+        items: [
+          "wmic memphysical get maxcapacity, memorydevices",
+          "Capacidad máxima.",
+          "Cantidad de ranuras.",
+          "Información de expansión.",
+        ],
+      },
+
+      {
+        title: "Información Disponible",
+        description: "Datos obtenidos.",
+        items: [
+          "BankLabel",
+          "Capacity",
+          "Speed",
+          "Manufacturer",
+          "TypeDetail",
+        ],
+      },
+
+      {
+        title: "Administrador de Tareas",
+        description: "Método alternativo.",
+        items: [
+          "Ctrl + Shift + Esc",
+          "Pestaña Rendimiento",
+          "Memoria",
+          "Información en tiempo real",
+        ],
+      },
+
+      {
+        title: "Casos de Uso",
+        description: "Situaciones habituales.",
+        items: [
+          "Ampliar RAM.",
+          "Comprobar compatibilidad.",
+          "Verificar velocidad.",
+          "Identificar módulos instalados.",
+        ],
+      },
+    ],
+  },
+},
 ];
