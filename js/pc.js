@@ -21,6 +21,15 @@ const pcApps = [
   // Mensajería
   ...pcMensajeria,
 
+  // Navegadores
+  ...pcNavegadores,
+
+  // Oficina
+  ...pcOficina,
+
+  // Grabadores
+  ...pcGrabadores,
+
   // Utilidades
   ...pcUtilidades,
 
