@@ -12,6 +12,15 @@ const pcApps = [
   // Complementos
   ...pcComplementos,
 
+  // Compresores
+  ...pcComprimidores,
+
+  // Gestores de Descargas
+  ...pcGestoresDescargas,
+
+  // Mensajería
+  ...pcMensajeria,
+
   // Utilidades
   ...pcUtilidades,
 
