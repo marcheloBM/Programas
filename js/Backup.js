@@ -1,4 +1,62 @@
 const pcBackup = [
+// AOMEI Backupper
+{
+  console: "Backup",
+  name: "AOMEI Backupper",
+  image: "img/Backup/aomei-backupper.png",
+
+  description:
+    "Software de copia de seguridad y recuperación que permite crear respaldos de archivos, particiones, discos completos y del sistema operativo.",
+
+  website: "https://www.ubackup.com/",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/DQQHDCzY#Q3phWTeb1IWDASld2k3PRA",
+    },
+  ],
+},
+// Cobian Backup
+{
+  console: "Backup",
+
+  name: "Cobian Backup",
+
+  image: "img/Backup/cobian-backup.jpg",
+
+  description:
+    "Herramienta gratuita para programar copias de seguridad automáticas de archivos y carpetas en discos locales, unidades externas y ubicaciones de red.",
+
+  website: "https://www.cobiansoft.com/cobianbackup.html",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/PQRmmbDD#_7h7s_ED3EIfOSalVIgNcw",
+    },
+  ],
+},
+// EaseUS Todo Backup Free
+{
+  console: "Backup",
+
+  name: "EaseUS Todo Backup Free",
+
+  image: "img/Backup/easeus-todo-backup.jpg",
+
+  description:
+    "Solución de respaldo y recuperación que permite proteger archivos, sistemas, particiones y discos mediante copias de seguridad programadas.",
+
+  website: "https://es.easeus.com/landing/newsletter-download.html?tbfree",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/uYxFwIQC#3J51uOArmqpn7x22fHrrxw",
+    },
+  ],
+},
 // FreeFileSync
 {
   console: "Backup",

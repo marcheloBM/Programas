@@ -1,5 +1,65 @@
 const pcComplementos = [
-    // Autoruns
+// Java
+{
+  console: "Complementos",
+
+  name: "Java",
+
+  image: "img/Complementos/java.jpg",
+
+  description:
+    "Entorno de ejecución y plataforma de desarrollo que permite ejecutar aplicaciones, juegos y software creados en Java en múltiples sistemas operativos.",
+
+  website: "https://www.java.com/es/download/",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/CVYRCDSD#FdrKufW7XoFVtVTEFh0jJQ",
+    },
+  ],
+},
+// Windows Photo Viewer
+{
+  console: "Complementos",
+
+  name: "Windows Photo Viewer",
+
+  image: "img/Complementos/windows-photo-viewer.jpg",
+
+  description:
+    "Visor clásico de imágenes de Microsoft que permite abrir, visualizar e imprimir fotografías y otros formatos gráficos mediante una interfaz simple y ligera.",
+
+  website: null,
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/file/bVo3GDYC#BXKpiVX1QeVYdMjOUB-v0YrsQVO5qYM0PMLUsATFs00",
+    },
+  ],
+},
+// Reinicio Detallado Windows
+{
+  console: "Complementos",
+
+  name: "Reinicio Detallado Windows",
+
+  image: "img/Complementos/reinicio-detallado-windows.png",
+
+  description:
+    "Herramienta que añade opciones avanzadas de reinicio y apagado en Windows, mostrando información detallada sobre los procesos y aplicaciones que impiden cerrar o reiniciar el sistema.",
+
+  website: null,
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/file/PM5EQYqJ#z5zZ2t-wJujscfwFcyR-T-OGrj8Idk5bgJdc3PU3cmM",
+    },
+  ],
+},
+// Autoruns
 {
   console: "Complementos",
   name: "Autoruns",
