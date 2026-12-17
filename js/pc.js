@@ -30,14 +30,26 @@ const pcApps = [
   // Grabadores
   ...pcGrabadores,
 
+  // Multimedia
+  ...pcMultimedia,
+
   // Utilidades
   ...pcUtilidades,
+
+  // Editores
+  ...pcEditores,
 
   // Juegos
   ...pcGames,
 
   // Información y Pruebas
   ...pcInformacion,
+
+  // Programacion
+  ...pcProgramacion,
+
+  // Grabar ISO en USB
+  ...pcGrabarUSB,
   
   // Tutoriales
   ...pcHelp,

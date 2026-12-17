@@ -1,4 +1,58 @@
 const pcGames = [
+// Battle.net
+{
+  console: "Games",
+  name: "Battle.net",
+  image: "img/Games/battlenet.jpg",
+
+  description:
+    "Plataforma de videojuegos de Blizzard Entertainment que permite descargar, instalar y actualizar juegos, gestionar bibliotecas digitales y comunicarse con amigos.",
+
+  website: "https://download.battle.net/es-es/desktop",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/HZQjgQbL#MZqKtx0cH_PGbHjY5q-osA",
+    },
+  ],
+},
+// EA app
+{
+  console: "Games",
+  name: "EA app",
+  image: "img/Games/ea-app.jpg",
+
+  description:
+    "Plataforma de videojuegos de Electronic Arts que permite comprar, descargar, instalar y actualizar juegos de EA, además de gestionar la biblioteca y conectar con amigos.",
+
+  website: "https://www.ea.com/es-es/ea-app",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/HB4jRKqb#dIRNFpbOQtWPIue9Wbzz-g",
+    },
+  ],
+},
+// Steam
+{
+  console: "Games",
+  name: "Steam",
+  image: "img/Games/steam.jpg",
+
+  description:
+    "Plataforma de distribución digital de videojuegos desarrollada por Valve que permite comprar, descargar, instalar y actualizar juegos, gestionar bibliotecas y acceder a funciones de comunidad.",
+
+  website: "https://store.steampowered.com/",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/mcRjDCYK#cTwh_2AiE06BcNYxOZ3Mbg",
+    },
+  ],
+},
 // Emuladores para Windows
 {
   console: "Games",

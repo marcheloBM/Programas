@@ -140,7 +140,60 @@ const pcUtilidades = [
     ],
   },
 },
+// CCleaner
+{
+  console: "Utilidades",
+  name: "CCleaner",
+  image: "img/Utilidades/ccleaner.jpg",
 
+  description:
+    "Herramienta de limpieza y optimización para Windows que permite eliminar archivos temporales, liberar espacio en disco, gestionar programas de inicio y mejorar la privacidad del sistema.",
+
+  website: "https://www.ccleaner.com/es-es/ccleaner/download",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/CIAhBIRJ#WYk7hv265_Vdg64uXL5n9w",
+    },
+  ],
+},
+// TeamViewer
+{
+  console: "Utilidades",
+  name: "TeamViewer",
+  image: "img/Utilidades/teamviewer.jpg",
+
+  description:
+    "Software de acceso y control remoto que permite conectarse a otros ordenadores mediante Internet para ofrecer asistencia técnica, transferir archivos y administrar dispositivos a distancia.",
+
+  website: "https://www.teamviewer.com/en-us/download/windows/",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/mUowBSwb#gLzidJSlWwJ-iUiMPnbozQ",
+    },
+  ],
+},
+// VirtualBox
+{
+  console: "Utilidades",
+  name: "VirtualBox",
+  image: "img/Utilidades/virtualbox.jpg",
+
+  description:
+    "Software gratuito de virtualización desarrollado por Oracle que permite crear y ejecutar máquinas virtuales con sistemas operativos como Windows y Linux sin modificar el sistema principal.",
+
+  website: "https://www.virtualbox.org/wiki/Downloads",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/aB5E3ZxC#XlLYpHjn0SIHy1q6DhUmXg",
+    },
+  ],
+},
 // Reparar Memorias USB
 {
   console: "Utilidades",
@@ -330,6 +383,24 @@ const pcUtilidades = [
     ],
   },
 },
+// USB Write Protector
+{
+  console: "Utilidades",
+  name: "USB Write Protector",
+  image: "img/Utilidades/usb-write-protector.jpg",
+
+  description:
+    "Herramienta para Windows que permite activar o desactivar la protección contra escritura en unidades USB, ayudando a evitar modificaciones o eliminaciones accidentales de archivos almacenados.",
+
+  website: null,
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/PUZWkSyZ#bJB6IgoqdhYA3uVpMfsw-g",
+    },
+  ],
+},
 // Mouse without Borders
 {
   console: "Utilidades",
@@ -469,5 +540,43 @@ const pcUtilidades = [
       },
     ],
   },
+},
+// GUIFormat
+{
+  console: "Utilidades",
+
+  name: "GUIFormat",
+
+  image: "img/Utilidades/guiformat.jpg",
+
+  description:
+    "Herramienta portátil para Windows que permite formatear memorias USB, tarjetas SD y discos externos en FAT32, incluso unidades superiores a 32 GB. Ideal para preparar dispositivos de almacenamiento compatibles con consolas y otros equipos.",
+
+  website: "http://ridgecrop.co.uk/index.htm?guiformat.htm",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/2AJiAQCJ#7FDL8EZ_8HNvm-ub0oCKqg",
+    },
+  ],
+},
+// MiniTool Partition Wizard
+{
+  console: "Utilidades",
+  name: "MiniTool Partition Wizard",
+  image: "img/Utilidades/minitool-partition-wizard.jpg",
+
+  description:
+    "Administrador de discos y particiones para Windows que permite crear, eliminar, formatear, redimensionar y gestionar particiones de discos HDD, SSD y unidades USB, además de incluir herramientas de diagnóstico y optimización del almacenamiento.",
+
+  website: "https://www.partitionwizard.com/",
+
+  downloads: [
+    {
+      name: "Mirror MEGA",
+      url: "https://mega.nz/folder/eBpGgbSQ#xBROT__OBHWgBgT1eL7rEg",
+    },
+  ],
 },
 ];
